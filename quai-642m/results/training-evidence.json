@@ -1,0 +1,165 @@
+{
+  "moe-topk-short-control-20261028-v1/result.json": {
+    "source_sha256": "1831344e31b020cc73304373dd202b955d46eb9dc30668ded583a7e0f98d339f",
+    "fields": {
+      "same_random_initial_parameter_sha256": "56b27f6536796bfcb946432e30e3afcfbbda9492bbbde934030229e57ee908d8",
+      "same_budget_completed": true,
+      "steady_top1_speedup": 1.2234402999215692,
+      "pure_k_only_causal_ablation": false,
+      "arms": {
+        "top1": {
+          "updates": 64,
+          "tokens_seen": 2962958,
+          "steady_tokens_per_second": 7438.155830906507,
+          "training_wall_tokens_per_second": 5872.900709494831,
+          "peak_allocated_mib": 6637.94140625
+        },
+        "top2": {
+          "updates": 64,
+          "tokens_seen": 2962958,
+          "steady_tokens_per_second": 6079.704772994108,
+          "training_wall_tokens_per_second": 5186.302484108511,
+          "peak_allocated_mib": 6645.7998046875
+        }
+      }
+    }
+  },
+  "moe-top1-continued-20261028-v1/result.json": {
+    "source_sha256": "3d1992050bb922a8cd478c7852662d3923ee48433947113ef8494011ca5119a4",
+    "fields": {
+      "top_k": 1,
+      "parameters": 642038080,
+      "active_parameters_per_token": 97040704,
+      "updates": 8051,
+      "target_tokens": 369029694,
+      "coverage": {
+        "original_mini_natural": {
+          "chunks": 636378,
+          "target_tokens": 100000172
+        },
+        "wikipedia_zh": {
+          "chunks": 164764,
+          "target_tokens": 80003545
+        },
+        "fineweb_edu_zh_4_5": {
+          "chunks": 133764,
+          "target_tokens": 120027818
+        },
+        "Math23K_official_train": {
+          "chunks": 21023,
+          "target_tokens": 1455937
+        },
+        "GSM8K_official_train": {
+          "chunks": 7323,
+          "target_tokens": 1554900
+        },
+        "TAL_train_mixed_school_levels": {
+          "chunks": 2982,
+          "target_tokens": 977072
+        },
+        "program_primary_topic_4": {
+          "chunks": 136654,
+          "target_tokens": 6397200
+        },
+        "program_primary_topic_6": {
+          "chunks": 137109,
+          "target_tokens": 11179130
+        },
+        "program_primary_topic_7": {
+          "chunks": 136622,
+          "target_tokens": 8611377
+        },
+        "program_primary_topic_1": {
+          "chunks": 136652,
+          "target_tokens": 8584768
+        },
+        "program_primary_topic_2": {
+          "chunks": 136203,
+          "target_tokens": 8749882
+        },
+        "program_primary_topic_0": {
+          "chunks": 136739,
+          "target_tokens": 5598339
+        },
+        "program_primary_topic_3": {
+          "chunks": 137182,
+          "target_tokens": 7895094
+        },
+        "program_primary_topic_5": {
+          "chunks": 137495,
+          "target_tokens": 7994460
+        }
+      },
+      "completed_planned_epoch": true,
+      "old_top2_updates_imported": false
+    }
+  },
+  "moe-commonsense-cloud5090-20261029-v1/local-return-acceptance.json": {
+    "source_sha256": "88cc1806a784ebc00dd381d51663945e3f30e97fe576ed5a379dc5bcb5ae7ba3",
+    "fields": {
+      "cloud_step": 530,
+      "local_step": 531,
+      "canonical_fp32_optimizer_restored": true,
+      "data_prefix_and_lr_clock_preserved": true,
+      "local_one_update_is_separate_branch_not_merged_into_cloud": true,
+      "runtime_history": [
+        {
+          "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+          "python": "3.13.5",
+          "torch_version": "2.13.0+cu130",
+          "attention_backend": "fa4",
+          "activation_checkpointing": false,
+          "micro_token_budget": 16384,
+          "optimizer": "adamw",
+          "batch_size": 4,
+          "accumulation_steps": 64
+        },
+        {
+          "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+          "python": "3.13.5",
+          "torch_version": "2.13.0+cu130",
+          "attention_backend": "fa4",
+          "activation_checkpointing": false,
+          "micro_token_budget": 24576,
+          "optimizer": "adamw",
+          "batch_size": 4,
+          "accumulation_steps": 64
+        },
+        {
+          "platform": "Windows-11-10.0.26200-SP0",
+          "python": "3.13.17",
+          "torch_version": "2.13.0+cu132",
+          "attention_backend": "fa4",
+          "activation_checkpointing": true,
+          "micro_token_budget": 4096,
+          "optimizer": "cpu-adamw",
+          "batch_size": 4,
+          "accumulation_steps": 64
+        }
+      ]
+    }
+  },
+  "moe-commonsense-cloud5090-20261029-v1/semantic-review.json": {
+    "source_sha256": "a7889760f27f10dfadd67464be173038d8a11d51216d516632d32618d736df86",
+    "fields": {
+      "candidate_step": 8448,
+      "last_step": 8459,
+      "completed_stage_target_tokens": 1250002588,
+      "cloud_target_tokens": 1172033119,
+      "math_cases": 64,
+      "math_explicit_number_matches": 0,
+      "reused_diagnostics_not_clean_official_benchmark": true
+    }
+  },
+  "moe-targeted-science-cloud5090-20261030-v1/semantic-review.json": {
+    "source_sha256": "1fdaa956ef3dd4fa5edbebca7c503b37ace33f48cd116a376ec892cc8671b34c",
+    "fields": {
+      "parent_selected_step": 128,
+      "new_selected_and_last_step": 164,
+      "science_new_context_full_content_improvement_gate": false,
+      "recommend_replace_parent128_for_targeted_science": false,
+      "all_science_completions_fully_read": 128,
+      "new_science_questions_on_taught_concepts_not_unseen_knowledge": true
+    }
+  }
+}
