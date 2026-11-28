@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.weight-cache/
+*.pt
+*.pth
+*.safetensors
+*.part[0-9]*
+*.log
+data/
+runs/
+setup/
+lan-access.json
+runtime.json
+.env*
+.vscode/

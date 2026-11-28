@@ -1,0 +1,16 @@
+# 来源、分工与使用范围
+
+| 范围 | 归属与协作 |
+|---|---|
+| 68M 稠密实验 | 从随机参数开始，用 PyTorch 编写和运行基础训练、助手 token 监督微调及固定题诊断。源码取自正式运行快照。使用了上游文本数据集。 |
+| QuAI 模型、训练和辅助实现 | 从 jingyaogong 及贡献者的 [MiniMind](https://github.com/jingyaogong/minimind) 演进；保留 [Apache-2.0 全文](quai-642m/LICENSE) 及[第三方声明](quai-642m/THIRD_PARTY_NOTICES.md)。8 专家 Top-1、路由负载诊断、FP32 保存恢复、混合目标与独立网页是在该工程基础上的修改。 |
+| 参考项目与工具 | Andrej Karpathy 及社区的 [nanochat](https://github.com/karpathy/nanochat) 是端到端训练流程的学习参考；[Phoenix Mini LLM](https://zqdesigned.github.io/phoenix-mini-llm/learning/volume-12-inference-evaluation-and-debugging/04-eos-stopping-criteria-and-repetition/) 用于理解 EOS 与重复停止。感谢 PyTorch、Hugging Face Transformers/Tokenizers 和 FlashAttention 的维护者。 |
+| AI 协作 | 发起人提出研究问题、选择预算与阶段、要求保留数学能力、冻结新题复测并决定展示哪些尝试。Codex 参与实现和重构、配置迁移、执行实验、排查运行问题、生成部分程序化训练材料、审阅开放题、开发浏览器界面和整理发布。这是人机协作记录，不对单个文件声称逐行人工原创。 |
+
+QuAI 的 [致谢记录](quai-642m/docs/ACKNOWLEDGEMENTS.md) 说明了继承关系和命名迁移。公开版为首次使用者新增分片下载与校验、调整网页默认注意力后端，并整理了无训练机路径的 68M 推理包。
+
+## 数据与模型
+
+68M 使用了 [MiniMind Dataset 的固定版本](https://huggingface.co/datasets/jingyaogong/minimind_dataset/tree/312afb4f76391145c6902f765bb51691c09a12f5) 中的预训练与 SFT 文本。其数据卡列有 Apache-2.0 和 CC-BY-NC-2.0。QuAI 各阶段还使用过中文百科、FineWeb 教育文本、数学训练题及程序生成的基础算术；最后一轮科学短答以 OpenStax 的[物理](https://openstax.org/books/physics/pages/4-2-newtons-first-law-of-motion-inertia)、[化学](https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism)和[生物](https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems)概念作参考。
+
+仓库展示个人学习与研究实验。仓库不再分发原始训练语料；使用者应查看各来源的数据条款。QuAI 代码的上游许可与第三方数据条款分别适用。两个推理检查点以研究展示形式提供，此次发布未另行授予通用商用许可。指标和图表来自对应阶段，不能用于直接给两种架构排名。

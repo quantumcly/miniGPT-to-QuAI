@@ -1,0 +1,48 @@
+{
+  "format_version": 2,
+  "task": "modern_dialogue",
+  "model_config": {
+    "vocab_size": 7680,
+    "context_length": 1024,
+    "embedding_dim": 768,
+    "num_layers": 8,
+    "num_heads": 12,
+    "feedforward_dim": 2048,
+    "dropout": 0.0,
+    "attention_backend": "cudnn"
+  },
+  "training_config": {
+    "phase": "foundation",
+    "budget_seconds": 9000.0,
+    "compile_forward": true,
+    "batch_size": 8,
+    "seed": 42,
+    "learning_rate": 0.0006,
+    "minimum_learning_rate": 6e-05,
+    "warmup_steps": 300,
+    "evaluation_interval": 1000,
+    "curriculum_batch_probability": 0.0,
+    "foundation_sampling": "shuffled_fixed_blocks_without_replacement",
+    "precision": "BF16_autocast_FP32_weights_and_optimizer"
+  },
+  "parameters": 68432640,
+  "origin": {
+    "kind": "random_weights",
+    "seed": 42,
+    "pretrained_weights_downloaded": false
+  },
+  "data_fingerprints": {
+    "foundation-train.bin": "7578ab00e299ea7215560e649f7fc9a07da2657f3660bcfba60a5f168118c198",
+    "foundation-validation.bin": "50e6881bf448e5e972cb8ebd7e71559ddbb4bed171ee3d8628d657fd52854ada",
+    "sft-curriculum-index.npy": "8b1cb1521ac6dc8d0595731bdc22bcde026eb73675b78c9a07749d13d27dbe11",
+    "sft-curriculum.bin": "8b8082f25c5ddf6d06c17af4357acd765fe175ca231877c93cb7190cef743e72",
+    "sft-train-index.npy": "af47e8534607a35b06a424873914f4646890bd64176b15bd3aa1a74c15d2d5a1",
+    "sft-train.bin": "3b31389bdefe56da78f1b18fa812de0a63d88829ab777090964065f87e9268d8",
+    "sft-validation-index.npy": "2df3119231eed6a3776aa284d773c124b9ba10d6e77f9788b116279955c7efa3",
+    "sft-validation.bin": "0fd9b867ead92dfcbb9d156db60dc447f5266398c70870d3f2d3a6db1e913ee2",
+    "tokenizer.json": "3e600e82d4ca34750dd16b190b2528d5b8e8cb9bbbcd5eba76f497a987723616"
+  },
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "initialize_from": null,
+  "parent_checkpoint_sha256": null
+}

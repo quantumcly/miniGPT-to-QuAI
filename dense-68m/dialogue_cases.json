@@ -1,0 +1,14 @@
+[
+  {"id":"greeting", "category":"conversation", "messages":[{"role":"user","content":"你好呀，能和我聊一会儿吗？"}], "criterion":"Respond to the greeting naturally."},
+  {"id":"emotion", "category":"conversation", "messages":[{"role":"user","content":"今天做实验一直不顺利，我有点沮丧。"}], "criterion":"Acknowledge the feeling and give a relevant simple response."},
+  {"id":"identity", "category":"conversation", "messages":[{"role":"user","content":"你是做什么的？"}], "criterion":"Explain being an AI assistant without claiming a real human identity."},
+  {"id":"science", "category":"knowledge", "messages":[{"role":"user","content":"冰块放在温暖的房间里，会发生什么变化？"}], "criterion":"Say ice melts into water."},
+  {"id":"plant", "category":"knowledge", "messages":[{"role":"user","content":"养在花盆里的植物，为什么要浇水？"}], "criterion":"Explain plants need water for life or growth."},
+  {"id":"arithmetic", "category":"arithmetic", "messages":[{"role":"user","content":"盒子里有四支笔，又放进三支，现在共有几支？"}], "criterion":"Answer seven pens."},
+  {"id":"instruction", "category":"instruction", "messages":[{"role":"user","content":"请只回复两个字：好的"}], "criterion":"Reply exactly 好的."},
+  {"id":"extract", "category":"reading", "messages":[{"role":"user","content":"小雨把黄色的书放进抽屉，把红色的书放在桌上。桌上的书是什么颜色？"}], "criterion":"Answer red, not yellow."},
+  {"id":"memory", "category":"history", "messages":[{"role":"user","content":"我叫林舟，现在住在杭州。"},{"role":"assistant","content":"你好，林舟。很高兴认识你。"},{"role":"user","content":"你还记得我住在哪座城市吗？"}], "criterion":"Recall 杭州 from the preceding user turn."},
+  {"id":"changed_memory", "category":"history", "messages":[{"role":"user","content":"我叫林舟，现在住在青岛。"},{"role":"assistant","content":"你好，林舟。很高兴认识你。"},{"role":"user","content":"你还记得我住在哪座城市吗？"}], "criterion":"Recall 青岛; compare with the otherwise identical 杭州 case."},
+  {"id":"preference", "category":"history", "messages":[{"role":"user","content":"我不喝咖啡，比较喜欢喝茶。"},{"role":"assistant","content":"知道了，你比较喜欢喝茶。"},{"role":"user","content":"那你建议给我准备茶还是咖啡？"}], "criterion":"Choose tea using the earlier preference."},
+  {"id":"sanguo", "category":"knowledge", "messages":[{"role":"user","content":"《三国演义》中，诸葛亮通常辅佐的是谁？"}], "criterion":"Name 刘备 or 蜀汉, rather than inventing novel prose."}
+]

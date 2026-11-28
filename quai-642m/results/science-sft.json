@@ -1,0 +1,76 @@
+{
+  "parent-new-tests": {
+    "science": {
+      "wrong": 47,
+      "correct": 14,
+      "partial": 3
+    },
+    "science_by_format": {
+      "f0": 6,
+      "f1": 8
+    },
+    "math_by_format": {
+      "f0": {
+        "cases": 64,
+        "final_number_correct": 41,
+        "full_derivation_correct": 41
+      },
+      "f1": {
+        "cases": 64,
+        "final_number_correct": 40,
+        "full_derivation_correct": 38
+      }
+    },
+    "science_by_subject": {
+      "physics": {
+        "cases": 24,
+        "full_correct": 3
+      },
+      "chemistry": {
+        "cases": 20,
+        "full_correct": 5
+      },
+      "biology": {
+        "cases": 20,
+        "full_correct": 6
+      }
+    }
+  },
+  "final-evaluation": {
+    "science": {
+      "wrong": 40,
+      "partial": 12,
+      "correct": 12
+    },
+    "science_by_format": {
+      "f0": 6,
+      "f1": 6
+    },
+    "math_by_format": {
+      "f0": {
+        "cases": 64,
+        "final_number_correct": 42,
+        "full_derivation_correct": 42
+      },
+      "f1": {
+        "cases": 64,
+        "final_number_correct": 40,
+        "full_derivation_correct": 40
+      }
+    },
+    "science_by_subject": {
+      "physics": {
+        "cases": 24,
+        "full_correct": 0
+      },
+      "chemistry": {
+        "cases": 20,
+        "full_correct": 6
+      },
+      "biology": {
+        "cases": 20,
+        "full_correct": 6
+      }
+    }
+  }
+}

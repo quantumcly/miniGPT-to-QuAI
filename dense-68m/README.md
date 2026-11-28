@@ -1,0 +1,32 @@
+# tiny-gpt-win · 68M 稠密模型
+
+这一版从 seed 42 的随机参数训练。8 层、12 头、768 隐藏维度，RoPE、RMSNorm、SwiGLU，词表 7,680，上下文 1,024。发布代码取自本次运行保存的源码快照。发布检查点保留训练时的权重、分词器、结构和步数，剔除了机器路径等运行元数据。
+
+## 运行一个回答
+
+先从仓库根目录用 `python fetch_weights.py dense` 下载。以下为 PowerShell，使用兼容 CUDA/cuDNN、支持 BF16 的 NVIDIA GPU。两个阶段建议各用自己的虚拟环境。
+
+```powershell
+cd dense-68m
+python -m venv .venv
+.\.venv\Scripts\python -m pip install -r requirements.txt
+.\.venv\Scripts\python modern_inference.py --prompt "请原样重复括号里的文字：（春风拂柳）" --temperature 0 --tokens 48
+```
+
+省略 `--prompt` 进入交互。训练入口为 `train_modern.py --help`；`download_modern_data.py` 固定上游版本并核 SHA，`prepare_modern_data.py` 构建分词器、缓存及排除已知评测提示。先运行基础阶段，再用 `--initialize-from` 从基础 best 初始化 SFT。`--seconds` 是运行预算，实际步数受硬件速度影响。[基础配置](results/foundation-config.json) · [SFT 配置](results/sft-config.json)
+
+## 结果
+
+| 阶段 | 更新次数 | 计分 token | 训练墙钟 | GPU 峰值张量 |
+|---|---:|---:|---:|---:|
+| 基础训练 | 47,127 | 386,064,384 | 8,970 秒 | 3,194 MiB |
+| 对话 SFT | 48,193 | 71,470,375 | 3,886 秒 | 3,454 MiB |
+
+| 贪心生成，完整回答通过 | 基础模型 | SFT |
+|---|---:|---:|
+| 常识 | 2/20 | 3/20 |
+| 严格指令 | 0/20 | 1/20 |
+| 短历史记忆 | 1/20 | 7/20 |
+| 成对历史均通过 | 0/10 | 2/10 |
+
+同一套诊断提示，每条最多生成 96 个 token。完整通过要求回答核心问题、满足指令、没有实质性附加错误。保存的回答由 AI 逐条复核。SFT 的常识关键词自动命中为 10/20，完整通过只有 3/20，例如回答中出现了“氧”却把人吸收的气体写成“二氧化碳”。`evaluate_modern.py` 可以重新生成并计算自动筛选数，不能单凭该数字重建语义评分。[基础训练曲线数据](results/foundation-metrics.csv) · [SFT 曲线数据](results/sft-metrics.csv)

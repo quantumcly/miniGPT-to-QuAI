@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "release": "v1.0.0",
+  "models": {
+    "dense": {
+      "path": "dense-68m/runs/dialogue-68m/sft/best.pt",
+      "bytes": 274344587,
+      "sha256": "89bc19931d6de25bcdb5240ebe92f42149816e0147a7cf3d1b7d00256636182c",
+      "assets": [
+        {
+          "name": "tiny-gpt-68m-sft.pt",
+          "bytes": 274344587,
+          "sha256": "89bc19931d6de25bcdb5240ebe92f42149816e0147a7cf3d1b7d00256636182c"
+        }
+      ]
+    },
+    "quai": {
+      "path": "quai-642m/models/science-sft-164/model.pth",
+      "bytes": 2587907595,
+      "sha256": "0b9b98abc718465054c1709995361a21731f7fe0f773f1a0777161efddecde7b",
+      "assets": [
+        {
+          "name": "quai-science-sft-164.pth.part01",
+          "bytes": 134217728,
+          "sha256": "d37025bd19b0fb4828545284bb1257b6f00e3242af83164d22261fc3e17ca635"
+        },
+        {
+          "name": "quai-science-sft-164.pth.part02",
+          "bytes": 134217728,
+          "sha256": "165bf55e30cfdafb3725139b477b37c781fab8be2036ae12cc7292cd6129df26"
+        },
+        {
+          "name": "quai-science-sft-164.pth.part03",
+          "bytes": 134217728,
+          "sha256": "2b3475188d7fb24c482b2048363371afa97fbf7ab4756f9e033fad1a0157896a"
+        },
+        {
+          "name": "quai-science-sft-164.pth.part04",
+          "bytes": 134217728,
+          "sha256": "13bfdaddf3a062f0314848e2249c802633898eed4d295b3cee7b9c64f5b8e2d0"
+        },
+        {
+          "name": "quai-science-sft-164.pth.part05",
+          "bytes": 134217728,
+          "sha256": "ae43ec71456ea83d45dc3822875d7bba5cb9d02f30def69c61ed2585416dda26"
+        },
+        {
+          "name": "quai-science-sft-164.pth.part06",
+          "bytes": 134217728,
+          "sha256": "374ae124c2d8687d894818c563ff3b520392ef15ec5d2c5c8fce326fa42e8621"
+        },
+        {
+          "name": "quai-science-sft-164.pth.part07",
+          "bytes": 134217728,
+          "sha256": "f23bd7eae161103fcba08b34e2faf0baa17d1958a817723462c8d430651141a6"
+        },
+        {
+          "name": "quai-science-sft-164.pth.part08",
+          "bytes": 134217728,
+          "sha256": "da25b4b63f8d2bf8da97576793ee4e309ee27faee557997b9309a0d40453c663"
+        },
+        {
+          "name": "quai-science-sft-164.pth.part09",
+          "bytes": 134217728,
+          "sha256": "8e0b9d2fa12461ea74a357889c9882cf47348d70d52e8c54ed27e4ba9737db20"
+        },
+        {
+          "name": "quai-science-sft-164.pth.part10",
+          "bytes": 134217728,
+          "sha256": "739c5dd2325fa0889131daa0051243fd9436d7d02af29b08baf8c5690c9746f5"
+        },
+        {
+          "name": "quai-science-sft-164.pth.part11",
+          "bytes": 134217728,
+          "sha256": "a65962f978d878fae3aaa33861a604380d71d4324ac088aed24af36f94d41445"
+        },
+        {
+          "name": "quai-science-sft-164.pth.part12",
+          "bytes": 134217728,
+          "sha256": "91bb7e744fa9abdf47fc49c9ed95582a138bf63bb8a1654b0fc4c9041f677615"
+        },
+        {
+          "name": "quai-science-sft-164.pth.part13",
+          "bytes": 134217728,
+          "sha256": "47aed2fb0518330b71d05703c22b82af8d294c5df1d350df249626638c7a6aff"
+        },
+        {
+          "name": "quai-science-sft-164.pth.part14",
+          "bytes": 134217728,
+          "sha256": "d4d27f8897d2119adebb02cfa352b9ab5e09ab5b84e3023b90dea2c20bee005a"
+        },
+        {
+          "name": "quai-science-sft-164.pth.part15",
+          "bytes": 134217728,
+          "sha256": "8e4df2b0b2f46c52e2f5df60430218dbdcb44b42c3a770b71747c4aeb106cf7f"
+        },
+        {
+          "name": "quai-science-sft-164.pth.part16",
+          "bytes": 134217728,
+          "sha256": "e2cea2d4aa8b4e727f559d17fa73051f8ad5a5ec67086a440387c53f7ce388a1"
+        },
+        {
+          "name": "quai-science-sft-164.pth.part17",
+          "bytes": 134217728,
+          "sha256": "6ff0df16cba384f1eeb454c9894cd0f2a096aa3b2d8f9faa5f1a7883553ba0f6"
+        },
+        {
+          "name": "quai-science-sft-164.pth.part18",
+          "bytes": 134217728,
+          "sha256": "286dc0b79bee38cc57587280b283e325bbe44f5d44b8300e351daf953c1a717b"
+        },
+        {
+          "name": "quai-science-sft-164.pth.part19",
+          "bytes": 134217728,
+          "sha256": "7c9bf72b57ddb3f6e28e2ca409af6cf819c730728e8547b4cde89b3bef37349e"
+        },
+        {
+          "name": "quai-science-sft-164.pth.part20",
+          "bytes": 37770763,
+          "sha256": "a4b1801da0b03fecceb20717148f73f0ec9bca5ea89b60240041fbd88860b8c0"
+        }
+      ]
+    }
+  }
+}

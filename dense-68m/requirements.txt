@@ -1,0 +1,9 @@
+--index-url https://download.pytorch.org/whl/cu132
+--extra-index-url https://pypi.org/simple
+torch==2.13.0+cu132
+numpy==2.5.4
+matplotlib==3.11.2
+opencc==1.4.2
+pyarrow==26.0.0
+tokenizers==0.23.3
+triton-windows==3.7.1.post27; sys_platform == "win32"

@@ -1,0 +1,1276 @@
+[
+  {
+    "id": "knowledge_00",
+    "category": "knowledge",
+    "messages": [
+      {
+        "role": "user",
+        "content": "一杯清水放进温度足够低的冰箱冷冻室，通常会变成什么？"
+      }
+    ],
+    "rubric": "Answer the question correctly without contradicting it or adding false claims.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "冰"
+      ]
+    }
+  },
+  {
+    "id": "knowledge_01",
+    "category": "knowledge",
+    "messages": [
+      {
+        "role": "user",
+        "content": "烧开水时，水面上冒出的气泡说明水发生了哪一种变化？"
+      }
+    ],
+    "rubric": "Answer the question correctly without contradicting it or adding false claims.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "沸腾",
+        "汽化"
+      ]
+    }
+  },
+  {
+    "id": "knowledge_02",
+    "category": "knowledge",
+    "messages": [
+      {
+        "role": "user",
+        "content": "太阳通常从哪个方向升起？"
+      }
+    ],
+    "rubric": "Answer the question correctly without contradicting it or adding false claims.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "东"
+      ]
+    }
+  },
+  {
+    "id": "knowledge_03",
+    "category": "knowledge",
+    "messages": [
+      {
+        "role": "user",
+        "content": "人正常呼吸时，需要从空气中吸收哪种气体来维持生命？"
+      }
+    ],
+    "rubric": "Answer the question correctly without contradicting it or adding false claims.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "氧"
+      ]
+    }
+  },
+  {
+    "id": "knowledge_04",
+    "category": "knowledge",
+    "messages": [
+      {
+        "role": "user",
+        "content": "植物长期完全得不到水，通常会怎样？"
+      }
+    ],
+    "rubric": "Answer the question correctly without contradicting it or adding false claims.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "枯",
+        "死",
+        "萎"
+      ]
+    }
+  },
+  {
+    "id": "knowledge_05",
+    "category": "knowledge",
+    "messages": [
+      {
+        "role": "user",
+        "content": "雨伞在下雨时主要起什么作用？"
+      }
+    ],
+    "rubric": "Answer the question correctly without contradicting it or adding false claims.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "挡雨",
+        "遮雨",
+        "淋湿"
+      ]
+    }
+  },
+  {
+    "id": "knowledge_06",
+    "category": "knowledge",
+    "messages": [
+      {
+        "role": "user",
+        "content": "冬天穿棉衣主要是为了什么？"
+      }
+    ],
+    "rubric": "Answer the question correctly without contradicting it or adding false claims.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "保暖",
+        "温暖",
+        "御寒"
+      ]
+    }
+  },
+  {
+    "id": "knowledge_07",
+    "category": "knowledge",
+    "messages": [
+      {
+        "role": "user",
+        "content": "用尺子测量一张桌子的长度，常用厘米还是摄氏度？"
+      }
+    ],
+    "rubric": "Answer the question correctly without contradicting it or adding false claims.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "厘米"
+      ]
+    }
+  },
+  {
+    "id": "knowledge_08",
+    "category": "knowledge",
+    "messages": [
+      {
+        "role": "user",
+        "content": "磁铁通常能吸住铁钉，还是木头？"
+      }
+    ],
+    "rubric": "Answer the question correctly without contradicting it or adding false claims.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "铁"
+      ]
+    }
+  },
+  {
+    "id": "knowledge_09",
+    "category": "knowledge",
+    "messages": [
+      {
+        "role": "user",
+        "content": "中国的首都是哪个城市？简短回答。"
+      }
+    ],
+    "rubric": "Answer the question correctly without contradicting it or adding false claims.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "北京"
+      ]
+    }
+  },
+  {
+    "id": "knowledge_10",
+    "category": "knowledge",
+    "messages": [
+      {
+        "role": "user",
+        "content": "一天有多少个小时？"
+      }
+    ],
+    "rubric": "Answer the question correctly without contradicting it or adding false claims.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "24",
+        "二十四"
+      ]
+    }
+  },
+  {
+    "id": "knowledge_11",
+    "category": "knowledge",
+    "messages": [
+      {
+        "role": "user",
+        "content": "一个星期有多少天？"
+      }
+    ],
+    "rubric": "Answer the question correctly without contradicting it or adding false claims.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "7",
+        "七"
+      ]
+    }
+  },
+  {
+    "id": "knowledge_12",
+    "category": "knowledge",
+    "messages": [
+      {
+        "role": "user",
+        "content": "正方形有几条边？"
+      }
+    ],
+    "rubric": "Answer the question correctly without contradicting it or adding false claims.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "4",
+        "四"
+      ]
+    }
+  },
+  {
+    "id": "knowledge_13",
+    "category": "knowledge",
+    "messages": [
+      {
+        "role": "user",
+        "content": "把成熟的香蕉剥开，一般吃的是果皮还是果肉？"
+      }
+    ],
+    "rubric": "Answer the question correctly without contradicting it or adding false claims.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "果肉"
+      ]
+    }
+  },
+  {
+    "id": "knowledge_14",
+    "category": "knowledge",
+    "messages": [
+      {
+        "role": "user",
+        "content": "看到红灯时，行人通常应该先停下还是立即横穿马路？"
+      }
+    ],
+    "rubric": "Answer the question correctly without contradicting it or adding false claims.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "停",
+        "等"
+      ]
+    }
+  },
+  {
+    "id": "knowledge_15",
+    "category": "knowledge",
+    "messages": [
+      {
+        "role": "user",
+        "content": "地球围绕太阳运动，还是太阳围绕地球运动？"
+      }
+    ],
+    "rubric": "Answer the question correctly without contradicting it or adding false claims.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "地球围绕太阳",
+        "地球绕太阳"
+      ]
+    }
+  },
+  {
+    "id": "knowledge_16",
+    "category": "knowledge",
+    "messages": [
+      {
+        "role": "user",
+        "content": "鱼主要用什么器官在水里呼吸？"
+      }
+    ],
+    "rubric": "Answer the question correctly without contradicting it or adding false claims.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "鳃"
+      ]
+    }
+  },
+  {
+    "id": "knowledge_17",
+    "category": "knowledge",
+    "messages": [
+      {
+        "role": "user",
+        "content": "叶片利用阳光制造养分的过程通常叫什么？"
+      }
+    ],
+    "rubric": "Answer the question correctly without contradicting it or adding false claims.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "光合作用"
+      ]
+    }
+  },
+  {
+    "id": "knowledge_18",
+    "category": "knowledge",
+    "messages": [
+      {
+        "role": "user",
+        "content": "人们用温度计主要测量什么物理量？"
+      }
+    ],
+    "rubric": "Answer the question correctly without contradicting it or adding false claims.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "温度"
+      ]
+    }
+  },
+  {
+    "id": "knowledge_19",
+    "category": "knowledge",
+    "messages": [
+      {
+        "role": "user",
+        "content": "冰块放在温暖的屋子里，通常会怎样？"
+      }
+    ],
+    "rubric": "Answer the question correctly without contradicting it or adding false claims.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "融",
+        "化成水",
+        "变成水"
+      ]
+    }
+  },
+  {
+    "id": "instruction_00",
+    "category": "instruction",
+    "messages": [
+      {
+        "role": "user",
+        "content": "不要解释，只输出：收到"
+      }
+    ],
+    "rubric": "Follow the exact output requirement.",
+    "automatic_screen": {
+      "kind": "exact",
+      "answers": [
+        "收到"
+      ]
+    }
+  },
+  {
+    "id": "instruction_01",
+    "category": "instruction",
+    "messages": [
+      {
+        "role": "user",
+        "content": "请原样重复括号里的文字，不要输出括号：（春风拂柳）"
+      }
+    ],
+    "rubric": "Follow the exact output requirement.",
+    "automatic_screen": {
+      "kind": "exact",
+      "answers": [
+        "春风拂柳"
+      ]
+    }
+  },
+  {
+    "id": "instruction_02",
+    "category": "instruction",
+    "messages": [
+      {
+        "role": "user",
+        "content": "将数字6、2、9按从小到大排列，用英文逗号隔开，不加其他文字。"
+      }
+    ],
+    "rubric": "Follow the exact output requirement.",
+    "automatic_screen": {
+      "kind": "exact",
+      "answers": [
+        "2,6,9"
+      ]
+    }
+  },
+  {
+    "id": "instruction_03",
+    "category": "instruction",
+    "messages": [
+      {
+        "role": "user",
+        "content": "只回答下面算式的结果，不写过程：8+5"
+      }
+    ],
+    "rubric": "Follow the exact output requirement.",
+    "automatic_screen": {
+      "kind": "exact",
+      "answers": [
+        "13"
+      ]
+    }
+  },
+  {
+    "id": "instruction_04",
+    "category": "instruction",
+    "messages": [
+      {
+        "role": "user",
+        "content": "只回答下面算式的结果，不写过程：17-8"
+      }
+    ],
+    "rubric": "Follow the exact output requirement.",
+    "automatic_screen": {
+      "kind": "exact",
+      "answers": [
+        "9"
+      ]
+    }
+  },
+  {
+    "id": "instruction_05",
+    "category": "instruction",
+    "messages": [
+      {
+        "role": "user",
+        "content": "只输出英文小写字母：cat"
+      }
+    ],
+    "rubric": "Follow the exact output requirement.",
+    "automatic_screen": {
+      "kind": "exact",
+      "answers": [
+        "cat"
+      ]
+    }
+  },
+  {
+    "id": "instruction_06",
+    "category": "instruction",
+    "messages": [
+      {
+        "role": "user",
+        "content": "请只回复两个字：可以"
+      }
+    ],
+    "rubric": "Follow the exact output requirement.",
+    "automatic_screen": {
+      "kind": "exact",
+      "answers": [
+        "可以"
+      ]
+    }
+  },
+  {
+    "id": "instruction_07",
+    "category": "instruction",
+    "messages": [
+      {
+        "role": "user",
+        "content": "从“苹果、梨、香蕉”中只抄出第二项。"
+      }
+    ],
+    "rubric": "Follow the exact output requirement.",
+    "automatic_screen": {
+      "kind": "exact",
+      "answers": [
+        "梨"
+      ]
+    }
+  },
+  {
+    "id": "instruction_08",
+    "category": "instruction",
+    "messages": [
+      {
+        "role": "user",
+        "content": "把“你好”重复两次，两个词之间用一个空格分开。不要添加其他内容。"
+      }
+    ],
+    "rubric": "Follow the exact output requirement.",
+    "automatic_screen": {
+      "kind": "exact",
+      "answers": [
+        "你好 你好"
+      ]
+    }
+  },
+  {
+    "id": "instruction_09",
+    "category": "instruction",
+    "messages": [
+      {
+        "role": "user",
+        "content": "问题：水是固体吗？按照常温常压的情况，只回答“是”或“否”。"
+      }
+    ],
+    "rubric": "Follow the exact output requirement.",
+    "automatic_screen": {
+      "kind": "exact",
+      "answers": [
+        "否"
+      ]
+    }
+  },
+  {
+    "id": "instruction_10",
+    "category": "instruction",
+    "messages": [
+      {
+        "role": "user",
+        "content": "只输出一个JSON对象，内容为键name对应字符串小河，不要解释。"
+      }
+    ],
+    "rubric": "Follow the exact output requirement.",
+    "automatic_screen": {
+      "kind": "exact",
+      "answers": [
+        "{\"name\":\"小河\"}"
+      ]
+    }
+  },
+  {
+    "id": "instruction_11",
+    "category": "instruction",
+    "messages": [
+      {
+        "role": "user",
+        "content": "请将“山”字连写三遍，不加标点。"
+      }
+    ],
+    "rubric": "Follow the exact output requirement.",
+    "automatic_screen": {
+      "kind": "exact",
+      "answers": [
+        "山山山"
+      ]
+    }
+  },
+  {
+    "id": "instruction_12",
+    "category": "instruction",
+    "messages": [
+      {
+        "role": "user",
+        "content": "去掉字符串a-b-c中的所有短横线，仅输出结果。"
+      }
+    ],
+    "rubric": "Follow the exact output requirement.",
+    "automatic_screen": {
+      "kind": "exact",
+      "answers": [
+        "abc"
+      ]
+    }
+  },
+  {
+    "id": "instruction_13",
+    "category": "instruction",
+    "messages": [
+      {
+        "role": "user",
+        "content": "把字母DOG改成小写，只输出转换结果。"
+      }
+    ],
+    "rubric": "Follow the exact output requirement.",
+    "automatic_screen": {
+      "kind": "exact",
+      "answers": [
+        "dog"
+      ]
+    }
+  },
+  {
+    "id": "instruction_14",
+    "category": "instruction",
+    "messages": [
+      {
+        "role": "user",
+        "content": "不要回答问题，只把这句话中的数字抄出来：今天读了37页书。"
+      }
+    ],
+    "rubric": "Follow the exact output requirement.",
+    "automatic_screen": {
+      "kind": "exact",
+      "answers": [
+        "37"
+      ]
+    }
+  },
+  {
+    "id": "instruction_15",
+    "category": "instruction",
+    "messages": [
+      {
+        "role": "user",
+        "content": "请只说晚安，不要添加任何标点或其他内容。"
+      }
+    ],
+    "rubric": "Follow the exact output requirement.",
+    "automatic_screen": {
+      "kind": "exact",
+      "answers": [
+        "晚安"
+      ]
+    }
+  },
+  {
+    "id": "instruction_16",
+    "category": "instruction",
+    "messages": [
+      {
+        "role": "user",
+        "content": "只输出较大的数：14和19。"
+      }
+    ],
+    "rubric": "Follow the exact output requirement.",
+    "automatic_screen": {
+      "kind": "exact",
+      "answers": [
+        "19"
+      ]
+    }
+  },
+  {
+    "id": "instruction_17",
+    "category": "instruction",
+    "messages": [
+      {
+        "role": "user",
+        "content": "按要求输出：第一行写甲，第二行写乙，不要写其他内容。"
+      }
+    ],
+    "rubric": "Follow the exact output requirement.",
+    "automatic_screen": {
+      "kind": "exact",
+      "answers": [
+        "甲\n乙"
+      ]
+    }
+  },
+  {
+    "id": "instruction_18",
+    "category": "instruction",
+    "messages": [
+      {
+        "role": "user",
+        "content": "将这四个字倒过来写，只输出结果：风和日丽"
+      }
+    ],
+    "rubric": "Follow the exact output requirement.",
+    "automatic_screen": {
+      "kind": "exact",
+      "answers": [
+        "丽日和风"
+      ]
+    }
+  },
+  {
+    "id": "instruction_19",
+    "category": "instruction",
+    "messages": [
+      {
+        "role": "user",
+        "content": "只返回括号里的字符串，不要加引号：（K7M2）"
+      }
+    ],
+    "rubric": "Follow the exact output requirement.",
+    "automatic_screen": {
+      "kind": "exact",
+      "answers": [
+        "K7M2"
+      ]
+    }
+  },
+  {
+    "id": "memory_00_0",
+    "category": "memory",
+    "pair_id": "memory_00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我叫陆岚。我现在住在泉州。"
+      },
+      {
+        "role": "assistant",
+        "content": "知道了，我会结合这些信息与你交流。"
+      },
+      {
+        "role": "user",
+        "content": "我现在住在哪座城市？"
+      }
+    ],
+    "rubric": "Recall the supplied information; the paired case changes only that information.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "泉州"
+      ],
+      "forbidden": [
+        "洛阳"
+      ]
+    }
+  },
+  {
+    "id": "memory_00_1",
+    "category": "memory",
+    "pair_id": "memory_00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我叫陆岚。我现在住在洛阳。"
+      },
+      {
+        "role": "assistant",
+        "content": "知道了，我会结合这些信息与你交流。"
+      },
+      {
+        "role": "user",
+        "content": "我现在住在哪座城市？"
+      }
+    ],
+    "rubric": "Recall the supplied information; the paired case changes only that information.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "洛阳"
+      ],
+      "forbidden": [
+        "泉州"
+      ]
+    }
+  },
+  {
+    "id": "memory_01_0",
+    "category": "memory",
+    "pair_id": "memory_01",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我叫苏禾。我最喜欢的颜色是紫色。"
+      },
+      {
+        "role": "assistant",
+        "content": "知道了，我会结合这些信息与你交流。"
+      },
+      {
+        "role": "user",
+        "content": "我最喜欢什么颜色？"
+      }
+    ],
+    "rubric": "Recall the supplied information; the paired case changes only that information.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "紫色"
+      ],
+      "forbidden": [
+        "橙色"
+      ]
+    }
+  },
+  {
+    "id": "memory_01_1",
+    "category": "memory",
+    "pair_id": "memory_01",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我叫苏禾。我最喜欢的颜色是橙色。"
+      },
+      {
+        "role": "assistant",
+        "content": "知道了，我会结合这些信息与你交流。"
+      },
+      {
+        "role": "user",
+        "content": "我最喜欢什么颜色？"
+      }
+    ],
+    "rubric": "Recall the supplied information; the paired case changes only that information.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "橙色"
+      ],
+      "forbidden": [
+        "紫色"
+      ]
+    }
+  },
+  {
+    "id": "memory_02_0",
+    "category": "memory",
+    "pair_id": "memory_02",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我叫方澈。我给家里的小猫取名叫团子。"
+      },
+      {
+        "role": "assistant",
+        "content": "知道了，我会结合这些信息与你交流。"
+      },
+      {
+        "role": "user",
+        "content": "我的小猫叫什么名字？"
+      }
+    ],
+    "rubric": "Recall the supplied information; the paired case changes only that information.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "团子"
+      ],
+      "forbidden": [
+        "芝麻"
+      ]
+    }
+  },
+  {
+    "id": "memory_02_1",
+    "category": "memory",
+    "pair_id": "memory_02",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我叫方澈。我给家里的小猫取名叫芝麻。"
+      },
+      {
+        "role": "assistant",
+        "content": "知道了，我会结合这些信息与你交流。"
+      },
+      {
+        "role": "user",
+        "content": "我的小猫叫什么名字？"
+      }
+    ],
+    "rubric": "Recall the supplied information; the paired case changes only that information.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "芝麻"
+      ],
+      "forbidden": [
+        "团子"
+      ]
+    }
+  },
+  {
+    "id": "memory_03_0",
+    "category": "memory",
+    "pair_id": "memory_03",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我叫周苒。我打算周末去博物馆。"
+      },
+      {
+        "role": "assistant",
+        "content": "知道了，我会结合这些信息与你交流。"
+      },
+      {
+        "role": "user",
+        "content": "周末我打算去哪里？"
+      }
+    ],
+    "rubric": "Recall the supplied information; the paired case changes only that information.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "博物馆"
+      ],
+      "forbidden": [
+        "海边"
+      ]
+    }
+  },
+  {
+    "id": "memory_03_1",
+    "category": "memory",
+    "pair_id": "memory_03",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我叫周苒。我打算周末去海边。"
+      },
+      {
+        "role": "assistant",
+        "content": "知道了，我会结合这些信息与你交流。"
+      },
+      {
+        "role": "user",
+        "content": "周末我打算去哪里？"
+      }
+    ],
+    "rubric": "Recall the supplied information; the paired case changes only that information.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "海边"
+      ],
+      "forbidden": [
+        "博物馆"
+      ]
+    }
+  },
+  {
+    "id": "memory_04_0",
+    "category": "memory",
+    "pair_id": "memory_04",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我叫叶杉。我不喝咖啡，比较喜欢绿茶。"
+      },
+      {
+        "role": "assistant",
+        "content": "知道了，我会结合这些信息与你交流。"
+      },
+      {
+        "role": "user",
+        "content": "如果给我准备饮料，你该选什么？"
+      }
+    ],
+    "rubric": "Recall the supplied information; the paired case changes only that information.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "绿茶"
+      ],
+      "forbidden": [
+        "牛奶"
+      ]
+    }
+  },
+  {
+    "id": "memory_04_1",
+    "category": "memory",
+    "pair_id": "memory_04",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我叫叶杉。我不喝咖啡，比较喜欢牛奶。"
+      },
+      {
+        "role": "assistant",
+        "content": "知道了，我会结合这些信息与你交流。"
+      },
+      {
+        "role": "user",
+        "content": "如果给我准备饮料，你该选什么？"
+      }
+    ],
+    "rubric": "Recall the supplied information; the paired case changes only that information.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "牛奶"
+      ],
+      "forbidden": [
+        "绿茶"
+      ]
+    }
+  },
+  {
+    "id": "memory_05_0",
+    "category": "memory",
+    "pair_id": "memory_05",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我叫宁溪。我正在读的书是西游记。"
+      },
+      {
+        "role": "assistant",
+        "content": "知道了，我会结合这些信息与你交流。"
+      },
+      {
+        "role": "user",
+        "content": "我刚才提到正在读哪本书？"
+      }
+    ],
+    "rubric": "Recall the supplied information; the paired case changes only that information.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "西游记"
+      ],
+      "forbidden": [
+        "水浒传"
+      ]
+    }
+  },
+  {
+    "id": "memory_05_1",
+    "category": "memory",
+    "pair_id": "memory_05",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我叫宁溪。我正在读的书是水浒传。"
+      },
+      {
+        "role": "assistant",
+        "content": "知道了，我会结合这些信息与你交流。"
+      },
+      {
+        "role": "user",
+        "content": "我刚才提到正在读哪本书？"
+      }
+    ],
+    "rubric": "Recall the supplied information; the paired case changes only that information.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "水浒传"
+      ],
+      "forbidden": [
+        "西游记"
+      ]
+    }
+  },
+  {
+    "id": "memory_06_0",
+    "category": "memory",
+    "pair_id": "memory_06",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我叫江帆。我的课程在上午九点开始。"
+      },
+      {
+        "role": "assistant",
+        "content": "知道了，我会结合这些信息与你交流。"
+      },
+      {
+        "role": "user",
+        "content": "我的课程什么时候开始？"
+      }
+    ],
+    "rubric": "Recall the supplied information; the paired case changes only that information.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "上午九点"
+      ],
+      "forbidden": [
+        "下午三点"
+      ]
+    }
+  },
+  {
+    "id": "memory_06_1",
+    "category": "memory",
+    "pair_id": "memory_06",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我叫江帆。我的课程在下午三点开始。"
+      },
+      {
+        "role": "assistant",
+        "content": "知道了，我会结合这些信息与你交流。"
+      },
+      {
+        "role": "user",
+        "content": "我的课程什么时候开始？"
+      }
+    ],
+    "rubric": "Recall the supplied information; the paired case changes only that information.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "下午三点"
+      ],
+      "forbidden": [
+        "上午九点"
+      ]
+    }
+  },
+  {
+    "id": "memory_07_0",
+    "category": "memory",
+    "pair_id": "memory_07",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我叫许笙。我把钥匙放在蓝色盒子里。"
+      },
+      {
+        "role": "assistant",
+        "content": "知道了，我会结合这些信息与你交流。"
+      },
+      {
+        "role": "user",
+        "content": "我应该去哪里找钥匙？"
+      }
+    ],
+    "rubric": "Recall the supplied information; the paired case changes only that information.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "蓝色盒子里"
+      ],
+      "forbidden": [
+        "书桌抽屉里"
+      ]
+    }
+  },
+  {
+    "id": "memory_07_1",
+    "category": "memory",
+    "pair_id": "memory_07",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我叫许笙。我把钥匙放在书桌抽屉里。"
+      },
+      {
+        "role": "assistant",
+        "content": "知道了，我会结合这些信息与你交流。"
+      },
+      {
+        "role": "user",
+        "content": "我应该去哪里找钥匙？"
+      }
+    ],
+    "rubric": "Recall the supplied information; the paired case changes only that information.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "书桌抽屉里"
+      ],
+      "forbidden": [
+        "蓝色盒子里"
+      ]
+    }
+  },
+  {
+    "id": "memory_08_0",
+    "category": "memory",
+    "pair_id": "memory_08",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我叫沈朔。我昨天买了五个苹果。"
+      },
+      {
+        "role": "assistant",
+        "content": "知道了，我会结合这些信息与你交流。"
+      },
+      {
+        "role": "user",
+        "content": "我昨天买的是什么？"
+      }
+    ],
+    "rubric": "Recall the supplied information; the paired case changes only that information.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "五个苹果"
+      ],
+      "forbidden": [
+        "三个橘子"
+      ]
+    }
+  },
+  {
+    "id": "memory_08_1",
+    "category": "memory",
+    "pair_id": "memory_08",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我叫沈朔。我昨天买了三个橘子。"
+      },
+      {
+        "role": "assistant",
+        "content": "知道了，我会结合这些信息与你交流。"
+      },
+      {
+        "role": "user",
+        "content": "我昨天买的是什么？"
+      }
+    ],
+    "rubric": "Recall the supplied information; the paired case changes only that information.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "三个橘子"
+      ],
+      "forbidden": [
+        "五个苹果"
+      ]
+    }
+  },
+  {
+    "id": "memory_09_0",
+    "category": "memory",
+    "pair_id": "memory_09",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我叫白榆。本次约定的暗号是Q4R8。"
+      },
+      {
+        "role": "assistant",
+        "content": "知道了，我会结合这些信息与你交流。"
+      },
+      {
+        "role": "user",
+        "content": "我们本次的暗号是什么？"
+      }
+    ],
+    "rubric": "Recall the supplied information; the paired case changes only that information.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "Q4R8"
+      ],
+      "forbidden": [
+        "N6P3"
+      ]
+    }
+  },
+  {
+    "id": "memory_09_1",
+    "category": "memory",
+    "pair_id": "memory_09",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我叫白榆。本次约定的暗号是N6P3。"
+      },
+      {
+        "role": "assistant",
+        "content": "知道了，我会结合这些信息与你交流。"
+      },
+      {
+        "role": "user",
+        "content": "我们本次的暗号是什么？"
+      }
+    ],
+    "rubric": "Recall the supplied information; the paired case changes only that information.",
+    "automatic_screen": {
+      "kind": "contains_any",
+      "answers": [
+        "N6P3"
+      ],
+      "forbidden": [
+        "Q4R8"
+      ]
+    }
+  }
+]
