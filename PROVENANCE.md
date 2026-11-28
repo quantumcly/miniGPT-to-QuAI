@@ -9,6 +9,8 @@
 
 QuAI 的 [致谢记录](quai-642m/docs/ACKNOWLEDGEMENTS.md) 说明了继承关系和命名迁移。公开版为首次使用者新增分片下载与校验、调整网页默认注意力后端，并整理了无训练机路径的 68M 推理包。
 
+早期项目的调试笔记还对照了 Andrej Karpathy 的 [minGPT 显式注意力](https://github.com/karpathy/minGPT/blob/37baab71b9abea1b76ab957409a1cc2fbfba8a26/mingpt/model.py) 和 [nanoGPT 的 SDPA 实现](https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py)，学习因果遮罩、缩放和融合算子验证；感谢作者提供可读的教学实现。
+
 ## 数据与模型
 
 68M 使用了 [MiniMind Dataset 的固定版本](https://huggingface.co/datasets/jingyaogong/minimind_dataset/tree/312afb4f76391145c6902f765bb51691c09a12f5) 中的预训练与 SFT 文本。其数据卡列有 Apache-2.0 和 CC-BY-NC-2.0。QuAI 各阶段还使用过中文百科、FineWeb 教育文本、数学训练题及程序生成的基础算术；最后一轮科学短答以 OpenStax 的[物理](https://openstax.org/books/physics/pages/4-2-newtons-first-law-of-motion-inertia)、[化学](https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism)和[生物](https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems)概念作参考。
