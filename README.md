@@ -6,12 +6,10 @@
 
 两个模型分别随机初始化。贯穿两个阶段的是同一个习惯：保留父检查点，用相同的问题读一遍训练前后的完整回答。
 
-| | tiny-gpt-win · 68M | QuAI · 642M |
-|---|---|---|
-| 模型 | 68,432,640 参数，8 层稠密 GPT，12 个注意力头 | 642,038,080 参数，8 层 MoE，每层 8 个专家，每 token 选 1 个 |
-| 训练现场 | Windows · RTX 5060 Laptop，单卡预训练与 SFT | Windows · RTX 5060 Laptop 起步，迁移至 Linux · 单张 RTX 5090 |
-| 可以试什么 | 在命令行测试一条指令或一段对话历史 | 在浏览器切换题目格式，查看模型收到的提示词、生成速度与停止原因 |
-| 项目入口 | [训练与运行说明](dense-68m/README.md) · [训练循环](dense-68m/train_modern.py) | [训练记录与运行说明](quai-642m/README.md) · [模型与路由](quai-642m/src/model/model_quai.py) |
+| tiny-gpt-win · 68M | QuAI · 642M |
+|---|---|
+| 68,432,640 参数的稠密 GPT。在笔记本上完成基础训练与对话微调。 | 642,038,080 参数的稀疏专家模型。从笔记本迁移到单张 RTX 5090 续训。 |
+| [命令行体验与训练记录](dense-68m/README.md) · [训练循环](dense-68m/train_modern.py) | [浏览器体验与训练记录](quai-642m/README.md) · [模型与路由](quai-642m/src/model/model_quai.py) |
 
 ## 第一阶段 · 68M 如何从续写走到对话
 
